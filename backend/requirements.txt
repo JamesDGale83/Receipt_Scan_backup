@@ -1,0 +1,31 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pytesseract
+python-multipart
+Pillow
+
+
+opencv-python-headless
+numpy
+python-dateutil 
+pydantic-settings  #was missing
+python-jose[cryptography]
+passlib[bcrypt]
+pymysql
+requests
+email-validator
+
+alembic
+psycopg2-binary
+asyncpg
+greenlet
+
+
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+aiosqlite

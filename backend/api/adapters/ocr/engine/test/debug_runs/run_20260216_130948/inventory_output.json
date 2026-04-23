@@ -1,0 +1,62 @@
+[
+    {
+        "name": "BABY CARROTS",
+        "price": 0.99,
+        "category": "Food"
+    },
+    {
+        "name": "PURDQUA MAX HYDRTN",
+        "price": 1.29,
+        "category": "Food"
+    },
+    {
+        "name": "MULTI PEPPERS",
+        "price": 2.29,
+        "category": "Food"
+    },
+    {
+        "name": "FLAT LEAF SPINACH",
+        "price": 1.79,
+        "category": "Food"
+    },
+    {
+        "name": "4G086 CILANTRO",
+        "price": 0.79,
+        "category": "Food"
+    },
+    {
+        "name": "LARGE EGGS",
+        "price": 1.96,
+        "category": "Food"
+    },
+    {
+        "name": "PRETZELSTICKS/MINT",
+        "price": 1.99,
+        "category": "Food"
+    },
+    {
+        "name": "MANDAR INS",
+        "price": 2.69,
+        "category": "Food"
+    },
+    {
+        "name": "LIMES",
+        "price": 2.45,
+        "category": "Food"
+    },
+    {
+        "name": "PLAIN NF GREEK YOG",
+        "price": 2.59,
+        "category": "Food"
+    },
+    {
+        "name": "SMKD TRKY/SMKD HAM",
+        "price": 3.99,
+        "category": "Food"
+    },
+    {
+        "name": "DELI SLICED PEPJAC",
+        "price": 1.49,
+        "category": "Food"
+    }
+]

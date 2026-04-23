@@ -1,0 +1,72 @@
+[
+    {
+        "name": "BAHY CARROTS",
+        "price": 0.99,
+        "category": "Food"
+    },
+    {
+        "name": "PURDAQUA MAX HYDIRTN",
+        "price": 1.29,
+        "category": "Food"
+    },
+    {
+        "name": "MULTI PEPPERS",
+        "price": 2.29,
+        "category": "Food"
+    },
+    {
+        "name": "FLAT LEAF SPINACH",
+        "price": 1.79,
+        "category": "Food"
+    },
+    {
+        "name": "CILANTRO",
+        "price": 0.79,
+        "category": "Food"
+    },
+    {
+        "name": "BANANAS I-RW",
+        "price": 1.51,
+        "category": "Food"
+    },
+    {
+        "name": "LARGE EGGS",
+        "price": 1.96,
+        "category": "Food"
+    },
+    {
+        "name": "PRATZELSTICKS/MINI",
+        "price": 1.99,
+        "category": "Food"
+    },
+    {
+        "name": "MANDARIN",
+        "price": 2.69,
+        "category": "Food"
+    },
+    {
+        "name": "LIMES",
+        "price": 2.45,
+        "category": "Food"
+    },
+    {
+        "name": "12 OZ HOT DOGE",
+        "price": 0.95,
+        "category": "Food"
+    },
+    {
+        "name": "PLAIN NF GREEK YOG",
+        "price": 2.99,
+        "category": "Food"
+    },
+    {
+        "name": "SMKD TRKY/SMKD HAM",
+        "price": 3.99,
+        "category": "Food"
+    },
+    {
+        "name": "DELI SLICED PEPJAC",
+        "price": 1.49,
+        "category": "Food"
+    }
+]
