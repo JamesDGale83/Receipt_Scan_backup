@@ -134,8 +134,8 @@ async def external_update_receipt(
         raise HTTPException(status_code=400, detail="No valid fields to update")
 
     # For external updates, bypass user_id validation for now
-    updated_receipt = await receipt_service.update_user_receipt(
-        receipt_repo, receipt_id=receipt_id, user_id=None, update_data=filtered_update
+    updated_receipt = await receipt_repo.update_receipt(
+        receipt_id=receipt_id, **filtered_update
     )
 
     if not updated_receipt:
